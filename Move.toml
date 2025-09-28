@@ -1,0 +1,16 @@
+[package]
+name = "products_contract"
+version = "1.0.0"
+authors = []
+
+[addresses]
+products_contract = "0x228eb5394465b40e14c0a421ab2da5b330aa5ea723b21dfd95bd8bb6a9c9a0d1"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
